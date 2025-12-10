@@ -1,0 +1,62 @@
+.logo{
+    display:block;
+    margin:auto;
+    height:50px;
+    width:50px;
+}
+body{
+    height:100vh;
+    background-image: linear-gradient(rgb(255,255,255), rgb(221, 105, 221));
+}
+.container{
+    margin:auto;
+    max-width: 955px;
+   border:2px solid black;
+   overflow-y: auto;
+   margin-bottom: 23px;
+   height: 40vh;
+   padding: auto;
+    height:78%;
+}
+.message{
+    background-color: rgb(98, 171, 234);
+    width:24%;
+    padding:10px;
+    margin :17px 12px;
+    border :2px solid black;
+    border-radius: 10px ;
+
+}
+.left{
+    float:left;
+    clear:both;
+
+}
+.right{
+    float:right;
+    clear:both;
+
+}
+#send-container {
+    display: flex;            /* FIXED */
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    max-width: 955px;
+    padding: 10px;
+}
+#messageinput {
+    width: 85%;
+    border-radius: 6px;
+    border: 2px solid black;
+    height: 34px;
+    padding-left: 10px;
+}
+.btn {
+    margin-left: 10px;
+    border-radius: 6px;
+    border: 2px solid black;
+    height: 40px;
+    padding: 0 20px;
+    cursor: pointer;
+}

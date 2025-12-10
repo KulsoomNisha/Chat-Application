@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iChat real time Node Socket.io chat app</title>
+
+   <script defer src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+<script defer src="client.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <img class="logo" src="bell imawebp.webp" alt="logo">
+    </nav>
+
+    <div class="container" id="message-container"></div>
+
+    <div class="send">
+        <form id="send-container">
+            <input type="text" id="messageinput" autocomplete="off">
+            <button class="btn" type="submit">send</button>
+        </form>
+    </div>
+</body>
+</html>
